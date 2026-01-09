@@ -1,0 +1,27 @@
+.formataPainelCima {  
+    text-align: left;
+	/*background-color: blue;*/
+}
+
+.formataPainelMeio {  
+    text-align: center;
+	/*background-color: blue;*/
+}
+
+.formataBotaoSampler {
+    width: 150px;
+    height: 150px;
+    background-color: #D3D3D3;	
+}
+
+.formataBotaoSampler:active {
+    width: 150px;
+    height: 150px;
+    background-color: red;	
+}
+
+.formataBotaoSampler:hover {
+    width: 150px;
+    height: 150px;
+    background-color: #5a595d;	
+}
